@@ -30,6 +30,5 @@
 ### Results and Findings
 [text]
 
-### How to Use
-[Clean up notebooks and add here]
+
 
