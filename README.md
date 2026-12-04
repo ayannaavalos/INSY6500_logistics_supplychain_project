@@ -13,6 +13,8 @@ The dataset used for this analysis was obtained from Kaggle, under the title Log
 
 Link: https://www.kaggle.com/datasets/danielsowah123/logistics-and-supply-chain/data
 
+Add the file to google drive using the path MyDrive/INSY_6500/logistics_supply_chain.csv
+
 
 ## Project Structure
 
